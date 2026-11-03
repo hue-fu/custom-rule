@@ -170,3 +170,5 @@ DOMAIN-SUFFIX,xsw.tw
 DOMAIN-SUFFIX,6fast.com
 #  filebot 
 DOMAIN-SUFFIX,filebot.net
+# 图片
+DOMAIN-SUFFIX,wallhaven.cc
