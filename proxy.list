@@ -137,6 +137,7 @@ DOMAIN-SUFFIX,wireshark.org
 # ubuntu
 DOMAIN-KEYWORD,ubuntu
 # 娱乐====================================
+DOMAIN-SUFFIX,dandanplay.net
 # macrumors 壁纸网站
 DOMAIN-SUFFIX,macrumors.com
 # pockyt.io 礼品卡
