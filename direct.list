@@ -6,3 +6,5 @@ DOMAIN-SUFFIX,blackmagicdesign.com
 DOMAIN-SUFFIX,cdn.jsdelivr.net
 # github 代理加速地址
 DOMAIN-SUFFIX,gh-proxy.org
+# 校园联合镜像
+DOMAIN-SUFFIX,edu.cn
