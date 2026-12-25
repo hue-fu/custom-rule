@@ -156,7 +156,7 @@ DOMAIN-SUFFIX,podcasts.apple.com
 DOMAIN-SUFFIX,yfamilys.com
 # 剪辑工作软件
 # Davinci 达芬奇
-DOMAIN-KEYWORD,blackmagic,PROXY
+DOMAIN-SUFFIX,blackmagicdesign.com
 # 观影小站
 DOMAIN-SUFFIX,xn--ykq321c.com
 DOMAIN-SUFFIX,xn--wcv59z.com
@@ -173,3 +173,4 @@ DOMAIN-SUFFIX,6fast.com
 DOMAIN-SUFFIX,filebot.net
 # 图片
 DOMAIN-SUFFIX,wallhaven.cc
+
