@@ -1,7 +1,5 @@
 # 网站
 DOMAIN-SUFFIX,freebuf.com
-# 达芬奇
-DOMAIN-SUFFIX,blackmagicdesign.com
 # CDN 加速地址
 DOMAIN-SUFFIX,cdn.jsdelivr.net
 # github 代理加速地址
